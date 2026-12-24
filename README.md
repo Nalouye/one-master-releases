@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/animation.gif" alt="one master." width="660">
+  <img src="docs/motion.gif" alt="one master." width="720">
 </p>
 
 <p align="center"><b>Un master qui sonne pro, sans chaîne à construire.</b><br>
