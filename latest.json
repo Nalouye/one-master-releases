@@ -1,6 +1,6 @@
 {
-  "version": "0.2.0",
-  "url": "https://raw.githubusercontent.com/Nalouye/one-master-releases/main/OneMaster-0.2.0.bin",
-  "sha256": "5eae48269ad5e013b2b5c351015571ed72dfb33d95661709592f777bc7bc50c5",
-  "notes": "Plus rapide, noir et or, EQ à la souris, AUTO par style, écoute façon Spotify, image stéréo, courbe du volume, infobulles."
+  "version": "0.4.1",
+  "url": "https://raw.githubusercontent.com/Nalouye/one-master-releases/main/OneMaster-0.4.1.bin",
+  "sha256": "f1de98fdb0173d2baaa84241c32a9d692c79d5133c936e05eb35c3e566e1cdc7",
+  "notes": "Assistant de mix, Punch, Grave+, Voix, EQ dynamique, mode album, et un master qui garde le contraste du morceau."
 }

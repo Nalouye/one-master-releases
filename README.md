@@ -7,9 +7,34 @@ VST3 pour Windows, à placer sur la piste Master.</p>
 
 ![One Master, égaliseur](docs/interface-egaliseur.png)
 
+## Nouveau dans la 0.4.1
+
+- **Assistant de mix** (à l'essai) : OneMaster sur chaque piste en « mode piste », et le master propose l'équilibre des volumes.
+- **Un master qui garde le contraste** : sur un mix déjà fort, la compression suit le niveau du morceau, et le limiteur a été retouché.
+- **Trois nouveaux modules** : Punch (attaques de la batterie), Grave+ (808 audible sur téléphone), Voix (avancer ou reculer la voix, de façon approximative).
+- **EQ dynamique** et **EQ centre / côtés**.
+- **Écoute simulée** : téléphone, voiture, enceinte Bluetooth, casque.
+- **Mode album** : même volume et même couleur d'un morceau à l'autre.
+- **Verrouillage** des modules quand tu changes de préréglage.
+- **Mode léger** : moins de calcul pendant la composition, qualité maximale à l'export.
+
+Avant d'exporter, laisse jouer la partie la plus forte du morceau : OneMaster apprend son niveau et le garde dans le projet.
+
+## L'assistant de mix
+
+1. Sur chaque piste à régler, ajoute One Master, clique sur **MIX**, puis sur **Cette fenêtre est sur une piste : mode piste**.
+2. Sur le Master, clique sur **MIX**, puis sur **Écouter et proposer**, et lance la lecture.
+3. Décoche ce que tu ne veux pas, puis applique. Rien ne change sans ton accord, et tu peux revenir comme avant.
+
+L'assistant ne règle que le volume des pistes.
+
+![One Master, assistant de mix](docs/interface-mix.png)
+
+<p align="center"><img src="docs/interface-piste.png" alt="One Master, mode piste" width="260"></p>
+
 ## Installer
 
-1. Télécharge **[l'installateur Windows](https://github.com/Nalouye/one-master-releases/raw/main/OneMaster-0.2.0-Installateur.exe)** (Windows 64 bits, version 0.2.0).
+1. Télécharge **[l'installateur Windows](https://github.com/Nalouye/one-master-releases/raw/main/OneMaster-0.4.1-Installateur.exe)** (Windows 64 bits, version 0.4.1).
 2. Ferme ton logiciel de musique, puis lance l'installateur. Il n'est pas signé : si Windows affiche « Windows a protégé votre ordinateur », clique sur **Informations complémentaires**, puis sur **Exécuter quand même**.
 3. Dans FL Studio : **Options > Manage plugins > Find installed plugins**, puis ajoute One Master sur la piste Master.
 
@@ -30,13 +55,20 @@ Pour le retirer, passe par les applications installées de Windows.
 | Module | Ce qu'il fait |
 |---|---|
 | Référence | Rapproche l'équilibre de celui d'un autre morceau |
-| Égaliseur | Quatre points à la souris, coupe-bas, phase linéaire en option |
+| Égaliseur | Quatre points à la souris, EQ dynamique, centre / côtés, coupe-bas, phase linéaire en option |
 | Résonances | Rabote les pics agressifs |
 | Colle | Compression douce qui soude le mix |
 | Multibande | Tient le grave et le reste séparément |
 | Chaleur | Saturation légère de type bande |
+| Punch | Renforce ou adoucit les attaques de la batterie |
+| Grave+ | Ajoute des harmoniques à la basse pour les petits haut-parleurs |
+| Voix | Avance ou recule la voix dans un mix déjà exporté (approximatif) |
 | Largeur | Ouvre les côtés, garde le grave au centre |
 | Limiteur | Monte le volume sans dépasser le plafond choisi |
+
+![One Master, grave renforcé](docs/interface-grave.png)
+
+![One Master, mode album](docs/interface-album.png)
 
 ![One Master, image stéréo et alerte mono](docs/interface-stereo.png)
 
