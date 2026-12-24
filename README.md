@@ -3,7 +3,7 @@
 </p>
 
 <p align="center"><b>Un master qui sonne pro, sans chaîne à construire.</b><br>
-VST3 pour Windows, à placer sur la piste Master.</p>
+VST3 pour Windows, VST3 et Audio Unit pour Mac, à placer sur la piste Master.</p>
 
 ![One Master, égaliseur](docs/interface-egaliseur.png)
 
@@ -32,7 +32,7 @@ L'assistant ne règle que le volume des pistes.
 
 <p align="center"><img src="docs/interface-piste.png" alt="One Master, mode piste" width="260"></p>
 
-## Installer
+## Installer sur Windows
 
 1. Télécharge **[l'installateur Windows](https://github.com/Nalouye/one-master-releases/raw/main/OneMaster-0.4.1-Installateur.exe)** (Windows 64 bits, version 0.4.1).
    *(En cas de souci avec cet installateur, l'[ancien installateur 0.4.1](anciennes-versions/OneMaster-0.4.1-Installateur-ancien.exe) reste disponible.)*
@@ -40,6 +40,19 @@ L'assistant ne règle que le volume des pistes.
 3. Dans FL Studio : **Options > Manage plugins > Find installed plugins**, puis ajoute One Master sur la piste Master.
 
 Pour le retirer, passe par les applications installées de Windows. Le désinstallateur propose aussi de supprimer tes réglages et sauvegardes (case décochée par défaut).
+
+## Installer sur Mac
+
+**[Télécharger OneMaster 0.4.1 pour Mac](https://github.com/Nalouye/one-master-releases/raw/main/OneMaster-Mac-0.4.1.dmg)** (Intel et Apple Silicon)
+
+1. Ferme ton logiciel de musique, ouvre le fichier `.dmg`, puis double-clique sur la couronne.
+2. L'application n'est pas signée par un compte Apple, donc macOS la bloque la première fois : ouvre **Réglages Système > Confidentialité et sécurité**, clique sur **Ouvrir quand même**, puis saisis ton mot de passe.
+3. Choisis VST3, Audio Unit ou les deux. Le plugin est installé pour ton compte seulement.
+4. Relance la recherche de plugins de ton logiciel.
+
+Pour le retirer, supprime `One Master.vst3` et `One Master.component` dans les dossiers `VST3` et `Components` de `~/Library/Audio/Plug-Ins`.
+
+*Version Mac à l'essai : vérifiée sur les machines Mac Intel de GitHub, pas encore dans un logiciel de musique ni sur un Mac Apple Silicon.*
 
 ## En bref
 
