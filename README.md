@@ -9,7 +9,7 @@ VST3 pour Windows, VST3 et Audio Unit pour Mac, à placer sur la piste Master.</
 
 ## Nouveau dans la 0.4.2
 
-- **Limiteur corrigé** : quand on le pousse fort, les crêtes respectent mieux le plafond choisi (Windows).
+- **Limiteur corrigé** : quand on le pousse fort, les crêtes respectent mieux le plafond choisi (Windows et Mac).
 
 ## Nouveau dans la 0.4.1
 
@@ -47,7 +47,9 @@ Pour le retirer, passe par les applications installées de Windows. Le désinsta
 
 ## Installer sur Mac
 
-**[Télécharger OneMaster 0.4.1 pour Mac](https://github.com/Nalouye/one-master-releases/raw/main/OneMaster-Mac-0.4.1.dmg)** (Intel et Apple Silicon)
+**[Télécharger OneMaster 0.4.2 pour Mac](https://github.com/Nalouye/one-master-releases/raw/main/OneMaster-Mac-0.4.2.dmg)** (Intel et Apple Silicon)
+
+*(En cas de souci, la [version 0.4.1](anciennes-versions/OneMaster-Mac-0.4.1.dmg) reste disponible.)*
 
 1. Ferme ton logiciel de musique, ouvre le fichier `.dmg`, puis double-clique sur la couronne.
 2. L'application n'est pas signée par un compte Apple, donc macOS la bloque la première fois : ouvre **Réglages Système > Confidentialité et sécurité**, clique sur **Ouvrir quand même**, puis saisis ton mot de passe.
