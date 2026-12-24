@@ -7,6 +7,10 @@ VST3 pour Windows, VST3 et Audio Unit pour Mac, à placer sur la piste Master.</
 
 ![One Master, égaliseur](docs/interface-egaliseur.png)
 
+## Nouveau dans la 0.4.2
+
+- **Limiteur corrigé** : quand on le pousse fort, les crêtes respectent mieux le plafond choisi (Windows).
+
 ## Nouveau dans la 0.4.1
 
 - **Assistant de mix** (à l'essai) : OneMaster sur chaque piste en « mode piste », et le master propose l'équilibre des volumes.
@@ -34,8 +38,8 @@ L'assistant ne règle que le volume des pistes.
 
 ## Installer sur Windows
 
-1. Télécharge **[l'installateur Windows](https://github.com/Nalouye/one-master-releases/raw/main/OneMaster-0.4.1-Installateur.exe)** (Windows 64 bits, version 0.4.1).
-   *(En cas de souci avec cet installateur, l'[ancien installateur 0.4.1](anciennes-versions/OneMaster-0.4.1-Installateur-ancien.exe) reste disponible.)*
+1. Télécharge **[l'installateur Windows](https://github.com/Nalouye/one-master-releases/raw/main/OneMaster-0.4.2-Installateur.exe)** (Windows 64 bits, version 0.4.2).
+   *(En cas de souci, la [version 0.4.1](anciennes-versions/OneMaster-0.4.1-Installateur.exe) reste disponible.)*
 2. Ferme ton logiciel de musique, puis lance l'installateur. Il n'est pas signé : si Windows affiche « Windows a protégé votre ordinateur », clique sur **Informations complémentaires**, puis sur **Exécuter quand même**.
 3. Dans FL Studio : **Options > Manage plugins > Find installed plugins**, puis ajoute One Master sur la piste Master.
 

@@ -1,6 +1,6 @@
 {
-  "version": "0.4.1",
-  "url": "https://raw.githubusercontent.com/Nalouye/one-master-releases/main/OneMaster-0.4.1.bin",
-  "sha256": "f1de98fdb0173d2baaa84241c32a9d692c79d5133c936e05eb35c3e566e1cdc7",
-  "notes": "Assistant de mix, Punch, Grave+, Voix, EQ dynamique, mode album, et un master qui garde le contraste du morceau."
+  "version": "0.4.2",
+  "url": "https://raw.githubusercontent.com/Nalouye/one-master-releases/main/OneMaster-0.4.2.bin",
+  "sha256": "24e342e90d82966e69b537ff83530212ccc85771c951806de83e1921c5650ef0",
+  "notes": "Limiteur corrigé : les crêtes respectent mieux le plafond quand on le pousse fort."
 }
