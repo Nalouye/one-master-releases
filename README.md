@@ -39,7 +39,7 @@ L'assistant ne règle que le volume des pistes.
 2. Ferme ton logiciel de musique, puis lance l'installateur. Il n'est pas signé : si Windows affiche « Windows a protégé votre ordinateur », clique sur **Informations complémentaires**, puis sur **Exécuter quand même**.
 3. Dans FL Studio : **Options > Manage plugins > Find installed plugins**, puis ajoute One Master sur la piste Master.
 
-Pour le retirer, passe par les applications installées de Windows.
+Pour le retirer, passe par les applications installées de Windows. Le désinstallateur propose aussi de supprimer tes réglages et sauvegardes (case décochée par défaut).
 
 ## En bref
 
